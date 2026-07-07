@@ -1,0 +1,5 @@
+print("Hello World")
+print("My name is Sam chanseyhak")
+print("I live in Phnom penh")
+print("I am a software engineer")
+print("I want to work for big tech company as a software engineer.")
