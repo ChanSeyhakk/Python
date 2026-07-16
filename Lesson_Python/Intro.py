@@ -1,0 +1,35 @@
+## Introduction about myself
+print(f"My name is Sam chanseyhak.")
+print(f"I am 20 years old.")
+print(f"My Major is Software Engineering")
+print(f"My goal is to become a professional software engineer who can work for big tech company.")
+print(f"I am software engineer student in Beltie Internation University.")
+print(f"I like self_taught")
+print(f"I like to listen to the music")
+
+## Introduction to Python
+print(f"Python is a programming language used for")
+print(f"Web development (backend).")
+print(f"Data science & AI.")
+print(f"Automation (scripts, bots).")
+print(f"Software development.")
+print(f"Game development.")
+print(f"Cybersecurity.")
+print(f"Scientific computing.")
+print(f"Education (teaching programming).")
+print(f"Python is popular because of its simplicity, readability, and versatility.")
+print(f"Python has a large and active community, which means there are many libraries and frameworks available for various tasks. ")
+print(f"Python is used in many industries, including web development, data science, machine learning, automation, and more.")
+print(f"Python is a great language for beginners, but it is also powerful enough for experienced developers to build complex applications.")
+print(f"Overall, Python's ease of use, extensive libraries, and wide range of applications contribute to its popularity in the programming world.")
+
+## How to install Python
+print(f"How to install Python: ")
+print(f"1. Go to the official Python website: https://www.python.org/downloads/")
+print(f"2. Click on the 'Download Python' button for the latest version.")
+print(f"3. Run the downloaded installer and follow the installation instructions.")
+print(f"4. After installation, you can verify that Python is installed correctly by opening a terminal or command prompt and typing 'python --version' or 'python3 --version'.")
+print(f"5. You can also install a code editor like Visual Studio Code or PyCharm to write and run your Python code more efficiently.")
+print(f"6. Once you have Python installed, you can start writing and running Python code in your terminal, command prompt, or code editor.")
+print(f"7. You can also use online platforms like Replit, Jupyter Notebook, or Google Colab to write and run Python code without installing anything on your computer.")
+

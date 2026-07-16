@@ -1,0 +1,11 @@
+name = input("Enter your name: ")
+age = int(input("Enter your age: "))
+major = input("Enter your major: ")
+university = input("Enter your university: ")
+year = int(input("What year are you in: "))
+
+print(f"Name  : {name}.")
+print(f"Age   : {age} years old.")
+print(f"Major : {major}.")
+print(f"University : {university}.")
+print(f"Year  : {year}")
